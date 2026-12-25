@@ -15,9 +15,7 @@
 
 CertGeek is a certification exam-prep platform I designed, built, and deployed solo. It's live, in active use, and under continuous development.
 
-The platform is **certification-agnostic by design** — it isn't built around a single exam body. New certifications are added as content rather than code, so the platform grows without being rewritten.
-
-The goal was to close the gap between passive studying and the way certification exams actually test you. Most prep tools stop at flashcards and multiple choice. Real exams include performance-based questions — interactive, scenario-driven tasks — plus sustained time pressure across a long exam. CertGeek covers both: 4,600+ practice questions in multiple formats, hands-on practice tools, eight types of PBQ-style interactive labs, a timed exam simulator, gamified learning, progress analytics, and a daily tech news feed.
+The goal was to close the gap between passive studying and the way certification exams actually test you. Most prep tools stop at flashcards and multiple choice. Real exams include performance-based questions — interactive, scenario-driven tasks — plus sustained time pressure across a long exam. CertGeek covers both: 4,600+ practice questions in multiple formats, hands-on practice tools, four GeekLabs, eight types of PBQ-style interactive labs, a timed exam simulator, gamified learning, progress analytics, and a daily tech news feed.
 
 All questions and labs are original content, written and reviewed for accuracy before publishing.
 
@@ -56,7 +54,7 @@ Multiple question formats so preparation isn't limited to recall:
 
 ### Exam Simulator
 
-A timed, 90-item practice exam that mirrors real test conditions — 87 multiple-choice questions and 3 PBQ-style labs under a single countdown, with question flagging — followed by a scored, per-topic breakdown of results.
+A timed, 90-item practice exam designed to simulate exam conditions — multiple-choice questions and up to 3 PBQ-style labs under a single countdown, with question flagging — followed by a scored, per-topic breakdown of results.
 
 <!-- SCREENSHOT: Exam in progress — subnetting PBQ lab, "3 labs + 87 questions" visible -->
 ![Timed practice exam showing a subnetting PBQ lab with countdown timer](screenshots/05-exam-simulator.png)
@@ -66,13 +64,13 @@ A timed, 90-item practice exam that mirrors real test conditions — 87 multiple
 
 ### Practice Tools
 
-Four hands-on tools under a shared hub, each deterministic and self-checking:
+Hands-on tools under a shared hub:
 
-**Interactive Labs** — Eight types of PBQ-style interactive labs for practicing the scenario-based tasks that appear on real certification exams: ordering, matching, subnetting tables, firewall/ACL rule reordering, network diagram placement, log analysis, certificate chain ordering, and scripted terminal investigations with a simulated command-line environment.
+**Interactive Labs** — Eight types of PBQ-style interactive labs for practicing scenario-based tasks inspired by the exam format: ordering, matching, subnetting tables, firewall/ACL rule reordering, network diagram placement, log analysis, certificate chain ordering, and scripted terminal investigations with a simulated command-line environment.
 
-<!-- SCREENSHOT: SOC investigation lab — simulated terminal, mid-task -->
+<!-- SCREENSHOT: Firewall rule ordering lab -->
 <p align="center">
-  <img src="screenshots/07-lab.png" width="600" alt="Interactive lab: investigating a suspicious connection in a simulated terminal">
+  <img src="screenshots/07-lab.png" width="600" alt="Interactive lab: putting firewall rules in the right order">
 </p>
 
 **Subnetting Practice** — Generated problems with per-field answer checking, a CIDR visualizer that shows the network/host bit split, and curated video walkthroughs.
@@ -86,12 +84,33 @@ Four hands-on tools under a shared hub, each deterministic and self-checking:
 
 **Firewall Rule Simulator** — Practice reading firewall rule tables and predicting how packets are handled, with first-match-wins logic and a field-by-field explanation trace.
 
+**More tools** — RJ45 Cable Wiring Lab, Packet Builder, DNS Resolution Visualizer, and Subnet Pizza (cut one network into slices and see how addresses, usable hosts and the CIDR change).
+
+![Subnet Pizza](screenshots/18-subnet-pizza.png)
+![Packet Builder](screenshots/19-packet-builder.png)
+
+### GeekLabs
+
+Hands-on labs where students build, break and fix things.
+
+![GeekLabs hub: NetLab, CableLab, TerminalLab and DomainLab](screenshots/13-geeklabs-hub.png)
+
+- **NetLab** — Build networks with drag and drop: add devices, connect cables, set addresses, then test them. 38 guided missions with hints.
+- **CableLab** — A virtual cabling bench for copper, coax and fibre, with 43 missions, hints, fault-finding and a timed job challenge.
+- **TerminalLab** — Practise terminal commands on simulated Linux and Windows machines, with a step-by-step Learner mode and a Beginner to Expert Regular mode.
+- **DomainLab** — Active Directory and Windows Server helpdesk practice: 66 tickets and 14 lessons for a made-up company.
+
+![NetLab](screenshots/14-netlab.png)
+![CableLab](screenshots/15-cablelab.png)
+![TerminalLab](screenshots/16-terminallab.png)
+![DomainLab](screenshots/17-domainlab.png)
+
 ### Games
 
 Three gamified learning modes under a dedicated Games section:
 
 - **Cyber Ops** — A 10-mission cybersecurity campaign with a storyline, XP system, and progressive difficulty
-- **Arcade Shooter** — 90 challenges across ports, Linux commands, and binary, with pixel-art visuals and a snap mechanic
+- **Arcade Shooter** — 120 challenges across ports, Linux commands, and binary, with pixel-art visuals and a snap mechanic
 - **Acronym Blaster** — 163 IT acronyms in a falling-arena speed drill with three difficulty modes (Chill, Normal, Blitz)
 
 <!-- SCREENSHOT: Games hub — all three game cards -->
@@ -133,13 +152,13 @@ Full dark mode toggle that persists across sessions. Fully responsive — built 
 
 Solo developer. Product design, UI/UX, frontend, backend, database design, authentication, security, content, testing, deployment, and ongoing maintenance.
 
-**By the numbers:** 4,600+ practice questions · 8 interactive lab types · 3 games · 4 published certifications · 872 passing tests
+**By the numbers:** 4,600+ practice questions · 4 GeekLabs · 8 interactive lab types · 3 games · 4 published certifications
 
 ---
 
 ## Source Code
 
-CertGeek is a live product and its application repository is private.
+CertGeek is a live product.
 
 This repository is a public showcase — overview, screenshots, and a link to the running app. The fastest way to evaluate the work is to [use it](https://www.certgeek.net).
 
@@ -156,4 +175,5 @@ All practice questions and interactive labs on CertGeek are original content cre
 ## Contact
 
 **GitHub:** [@agahazeeb](https://github.com/agahazeeb)
-- **LinkedIn:** (www.linkedin.com/in/agahazeeb)
+
+**LinkedIn:** [linkedin.com/in/agahazeeb](https://www.linkedin.com/in/agahazeeb)
