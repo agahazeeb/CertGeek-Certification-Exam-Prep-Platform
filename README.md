@@ -111,7 +111,7 @@ Three gamified learning modes under a dedicated Games section:
 
 - **Cyber Ops** — A 10-mission cybersecurity campaign with a storyline, XP system, and progressive difficulty
 - **Arcade Shooter** — 120 challenges across ports, Linux commands, and binary, with pixel-art visuals and a snap mechanic
-- **Acronym Blaster** — 163 IT acronyms in a falling-arena speed drill with three difficulty modes (Chill, Normal, Blitz)
+- **Acronym Blaster** — 163 IT acronyms in a falling-arena speed drill with adjustable speed
 
 <!-- SCREENSHOT: Games hub — all three game cards -->
 ![CertGeek games hub: Cyber Ops, Arcade Shooter, and Acronym Blaster](screenshots/10-games.png)
@@ -169,6 +169,8 @@ This repository is a public showcase — overview, screenshots, and a link to th
 CertGeek is an independent study tool and is not affiliated with, endorsed by, sponsored by, or authorized by CompTIA or Cisco. CompTIA®, A+®, Network+®, and Security+® are registered trademarks of the Computing Technology Industry Association. Cisco® and CCNA® are trademarks of Cisco Systems, Inc. All trademarks are used here for identification purposes only.
 
 All practice questions and interactive labs on CertGeek are original content created for study purposes. They are not actual exam questions, and they do not reproduce, replicate, or represent the content of any certification exam. Use of this platform does not guarantee certification exam results.
+
+CertGeek is also not affiliated with, endorsed by, or sponsored by Microsoft. Microsoft, Windows, Windows Server and Active Directory are trademarks of the Microsoft group of companies.
 
 ---
 
